@@ -33,7 +33,7 @@ public class Enemy : MonoBehaviour
 
 
         PointIndex++;
-        target = Points.points[PointIndex + 1];
+        target = Points.points[PointIndex ];
 
     }
 } 

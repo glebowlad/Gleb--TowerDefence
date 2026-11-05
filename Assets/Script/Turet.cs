@@ -1,5 +1,9 @@
 using UnityEngine;
 using System.Collections;
+using UnityEditor.Experimental.GraphView;
+using Unity.VisualScripting;
+using System;
+using System.Security.Cryptography.X509Certificates;
 
 public class Turret : MonoBehaviour
 {
@@ -8,6 +12,11 @@ public class Turret : MonoBehaviour
     public string enemyTag = "Enemy";
     public Transform partToRotate;
     public float turnSpeed = 10f;
+    public GameObject bulletPrefab;
+    private float fireCountdown = 0;
+    
+    private float fireRate = 1f;
+    public Transform firePoint;
 
     void Start()
     {
@@ -50,10 +59,24 @@ public class Turret : MonoBehaviour
         Quaternion lookRotation = Quaternion.LookRotation(dir);
         Vector3 rotation = Quaternion.Lerp(partToRotate.rotation, lookRotation, Time.deltaTime * turnSpeed).eulerAngles;
         partToRotate.rotation = Quaternion.Euler(0f, rotation.y, 0f);
-
+        if (fireCountdown <= 0f)
+        {
+            Shoot();
+            fireCountdown = 1f / fireRate;
+        }
+        fireCountdown -= Time.deltaTime;
 
 
     }
+
+    private void Shoot()
+    {
+        GameObject bulletGO = (GameObject)Instantiate(bulletPrefab, firePoint.position, firePoint.rotation);
+        Bullet bullet = bulletGO.GetComponent<Bullet>();
+        if (bullet != null)
+            bullet.Seek(target);
+    }
+
     void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.red;
