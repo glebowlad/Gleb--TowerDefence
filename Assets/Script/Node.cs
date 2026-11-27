@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using static UnityEngine.GraphicsBuffer;
 
 public class Node : MonoBehaviour
@@ -19,10 +20,18 @@ public class Node : MonoBehaviour
     }
     void OnMouseEnter()
     {
-        rend.material.color = hoverColor;
+        if (EventSystem.current.IsPointerOverGameObject())
+            return;
+        if (BuildManager.instance.GetTurretToBuild() == null)
+            return;
     }
     void OnMouseDown()
     {
+        if (EventSystem.current.IsPointerOverGameObject())
+            return;
+        if (BuildManager.instance.GetTurretToBuild() == null)
+            return;
+
         if (turret != null)
         {
             Debug.Log("Can't build there! - TODO: Display on screen.");

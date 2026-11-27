@@ -6,10 +6,10 @@ using UnityEngine.PlayerLoop;
 public class CameraControler : MonoBehaviour
 {
     private float  CameraSpeed = 30f ;
-    private float minZ = -78f;
-    private float maxZ = 25f;
-    private float minX = -90f;
-    private float maxX = 160f;
+    private float minZ = -50f;
+    private float maxZ = 15f;
+    private float minX = -30f;
+    private float maxX = 100f;
     private float scrollSpeed = 5f ;
     private float minY = 10f ;
     private float maxY = 80f ;

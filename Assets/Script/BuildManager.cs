@@ -17,11 +17,10 @@ public class BuildManager : MonoBehaviour
         instance = this;
 
     }
-
-    void Start()
-    {
-        turretToBuild = standardTurretPrefab;
+    public void SetTurretToBuild(GameObject gun) {
+        turretToBuild = gun; 
     }
+   
    
     public GameObject GetTurretToBuild()
     {
