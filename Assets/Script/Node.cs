@@ -24,6 +24,7 @@ public class Node : MonoBehaviour
             return;
         if (BuildManager.instance.GetTurretToBuild() == null)
             return;
+        rend.material.color = hoverColor;
     }
     void OnMouseDown()
     {
