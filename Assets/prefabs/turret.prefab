@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &603448242955227343
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6347656945331643485}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6347656945331643485
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 603448242955227343}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.0833168, y: 0.94163096, z: 0.32247162}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6412913751026926898}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &8723236242748614949
 GameObject:
   m_ObjectHideFlags: 0
@@ -149,7 +180,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 631f794c882d5434ba52199616cadd28, type: 2}
     - target: {fileID: 919132149155446097, guid: 0ed08e98a79bc1147acc0918575db7fa, type: 3}
       propertyPath: m_Name
-      value: Tower Vers.0.6 (1)
+      value: Sdandart turet
       objectReference: {fileID: 0}
     - target: {fileID: 1103657474268557291, guid: 0ed08e98a79bc1147acc0918575db7fa, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -208,6 +239,9 @@ PrefabInstance:
     - {fileID: 3279066977390623205, guid: 0ed08e98a79bc1147acc0918575db7fa, type: 3}
     - {fileID: -1458571127653508740, guid: 0ed08e98a79bc1147acc0918575db7fa, type: 3}
     m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0ed08e98a79bc1147acc0918575db7fa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6347656945331643485}
     - targetCorrespondingSourceObject: {fileID: 8189484956942284330, guid: 0ed08e98a79bc1147acc0918575db7fa, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6712112728722015344}
@@ -244,6 +278,11 @@ MonoBehaviour:
   turnSpeed: 10
   bulletPrefab: {fileID: 848487946990665241, guid: f0e3e8b140966f44e931ea8b3ff3cf38, type: 3}
   firePoint: {fileID: 6712112728722015344}
+--- !u!4 &6412913751026926898 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0ed08e98a79bc1147acc0918575db7fa, type: 3}
+  m_PrefabInstance: {fileID: 6878551792071795417}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &6663015513871772026 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -9006549272062162013, guid: 0ed08e98a79bc1147acc0918575db7fa, type: 3}
