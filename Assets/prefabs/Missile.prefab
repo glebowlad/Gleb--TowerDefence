@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 7714715326954586847}
   - component: {fileID: 2077984386668279450}
   - component: {fileID: 3041160909884036383}
+  - component: {fileID: 5049530031983209457}
   m_Layer: 0
   m_Name: Missile
   m_TagString: Untagged
@@ -61,7 +62,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 28b5ade894c5c93408529444850e0aaa, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -83,3 +84,18 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &5049530031983209457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8347470162191730597}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b782d6afe09a6b40b95a7157685c1db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speed: 70
+  explodeRadius: 5
+  impactEffect: {fileID: 0}

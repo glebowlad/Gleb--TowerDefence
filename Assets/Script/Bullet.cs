@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using static UnityEngine.GraphicsBuffer;
 
@@ -5,6 +6,8 @@ public class Bullet : MonoBehaviour
 {
     private Transform _target;
     public float speed = 70f;
+    public float explodeRadius = 0f;
+
     public GameObject impactEffect;
     
 public void Seek(Transform target)
@@ -29,8 +32,27 @@ public void Seek(Transform target)
     }
     void HitTarget()
     {
-        Destroy(_target.gameObject);
-        Destroy(gameObject);
+        if (explodeRadius > 0) {
+            Explode();
+        }
+        else
+         { Damage(_target); }
+            Destroy(gameObject);
     }
 
+    private void Damage(Transform enemy) { Destroy(enemy.gameObject); }
+
+    
+
+    private void Explode()
+    {
+        Collider[] colliders = Physics.OverlapSphere(transform.position, explodeRadius);
+        foreach (Collider collider in colliders)
+        {
+            if (collider.tag == "Enemy")
+            {
+                Damage(collider.transform);
+            }
+        }
+    }
 }
